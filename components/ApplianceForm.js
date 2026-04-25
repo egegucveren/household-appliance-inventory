@@ -123,18 +123,18 @@ export default function ApplianceForm({
             Mobile
             <input
               autoComplete="tel"
-              maxLength="25"
+              maxLength="20"
               minLength="7"
               name="mobile"
               onBlur={handleBlur}
               onChange={handleFieldChange}
-              pattern="\+?[0-9 ()-]{7,25}"
+              pattern="[0-9]{7,20}"
               required
-              title="Use digits with optional spaces, brackets, dashes, and a leading plus sign."
+              title="Use 7-20 digits only."
               type="tel"
               value={form.mobile}
             />
-            <small>7-20 digits with optional spaces, brackets, dashes, and leading plus.</small>
+            <small>7-20 digits only.</small>
           </label>
 
           <label>

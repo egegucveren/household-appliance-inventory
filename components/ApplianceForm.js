@@ -74,7 +74,6 @@ export default function ApplianceForm({
               name="firstName"
               onBlur={handleBlur}
               onChange={handleFieldChange}
-              pattern="[A-Za-zÀ-ÖØ-öø-ÿĀ-ž][A-Za-zÀ-ÖØ-öø-ÿĀ-ž '\-’]{1,49}"
               required
               title="Use letters, including accented letters, plus spaces, apostrophes, or hyphens."
               type="text"
@@ -92,7 +91,6 @@ export default function ApplianceForm({
               name="lastName"
               onBlur={handleBlur}
               onChange={handleFieldChange}
-              pattern="[A-Za-zÀ-ÖØ-öø-ÿĀ-ž][A-Za-zÀ-ÖØ-öø-ÿĀ-ž '\-’]{1,49}"
               required
               title="Use letters, including accented letters, plus spaces, apostrophes, or hyphens."
               type="text"
@@ -110,7 +108,6 @@ export default function ApplianceForm({
               name="address"
               onBlur={handleBlur}
               onChange={handleFieldChange}
-              pattern="[A-Za-zÀ-ÖØ-öø-ÿĀ-ž0-9 ,.'#&()\/-]{5,120}"
               required
               title="Use normal address characters such as letters, numbers, commas, brackets, slashes, hyphens, or #."
               type="text"

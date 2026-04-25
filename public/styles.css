@@ -1,3 +1,4 @@
+/* Defines the shared colour palette, spacing feel, and shadow values for the site. */
 :root {
   color-scheme: light;
   --ink: #16231f;
@@ -17,6 +18,7 @@
   --shadow: 0 18px 45px rgba(22, 35, 31, 0.12);
 }
 
+/* Applies predictable sizing across all elements. */
 * {
   box-sizing: border-box;
 }
@@ -25,6 +27,7 @@ html {
   min-width: 320px;
 }
 
+/* Sets the base page layout and overall typography. */
 body {
   margin: 0;
   background:
@@ -46,6 +49,7 @@ a {
   color: var(--primary);
 }
 
+/* Styles the sticky site header and top navigation. */
 .site-header {
   align-items: center;
   background: rgba(255, 255, 255, 0.94);
@@ -102,6 +106,7 @@ nav a:hover {
   border-color: var(--line);
 }
 
+/* Controls the main page container and homepage hero area. */
 .page {
   margin: 0 auto;
   max-width: 1120px;
@@ -161,6 +166,7 @@ h2 {
   max-width: 650px;
 }
 
+/* Styles reusable action buttons and links. */
 .quick-actions,
 .form-actions {
   align-items: center;
@@ -202,6 +208,7 @@ button:hover {
   background: var(--panel-soft);
 }
 
+/* Controls the homepage image treatment and action card grid. */
 .photo-band,
 .dashboard-image {
   aspect-ratio: 4 / 3;
@@ -272,6 +279,7 @@ button:hover {
   line-height: 1.2;
 }
 
+/* Styles section headings and the main appliance form layout. */
 .page-title {
   border-bottom: 1px solid var(--line);
   display: grid;
@@ -321,6 +329,7 @@ label small {
   line-height: 1.35;
 }
 
+/* Styles form controls and validation states. */
 input,
 select,
 button {
@@ -380,6 +389,7 @@ button.danger:hover {
   font-weight: 800;
 }
 
+/* Styles lookup forms, feedback messages, and result panels. */
 .lookup-form {
   align-items: end;
   background: var(--panel);
@@ -430,6 +440,7 @@ button.danger:hover {
   border-color: var(--danger);
 }
 
+/* Styles the definition lists used to display appliance and user details. */
 dl {
   display: grid;
   gap: 10px 18px;
@@ -448,6 +459,7 @@ dd {
   overflow-wrap: anywhere;
 }
 
+/* Styles the footer area and attribution text. */
 .site-footer {
   border-top: 1px solid var(--line);
   color: var(--muted);
@@ -461,6 +473,7 @@ dd {
   margin: 0;
 }
 
+/* Adjusts the layout for tablet-sized screens. */
 @media (max-width: 900px) {
   .dashboard,
   .actions {
@@ -477,6 +490,7 @@ dd {
   }
 }
 
+/* Stacks navigation, cards, and forms for smaller mobile screens. */
 @media (max-width: 640px) {
   .site-header {
     align-items: stretch;

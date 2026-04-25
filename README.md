@@ -1,6 +1,6 @@
 # SWD Assignment 2
 
-Household appliance inventory system using Node.js, Express, EJS, and MySQL.
+Household appliance inventory system using Next.js and MySQL.
 
 ## 1. Install Packages
 
@@ -24,13 +24,7 @@ If your MySQL root user has no password, use:
 
 ## 3. Create `.env`
 
-Copy the example file:
-
-```bash
-cp .env.example .env
-```
-
-Then open `.env` and set your MySQL password:
+Create a `.env` file in the project root and add your database settings:
 
 ```text
 DB_HOST=127.0.0.1
@@ -44,7 +38,16 @@ PORT=3000
 
 ## 4. Run The App
 
+For development:
+
 ```bash
+npm run dev
+```
+
+For production:
+
+```bash
+npm run build
 npm start
 ```
 
